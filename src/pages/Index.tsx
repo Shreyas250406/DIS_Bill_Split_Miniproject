@@ -157,9 +157,9 @@ const Index = () => {
               </div>
             </div>
             <div className="flex items-center gap-3">
-              {!currentGroup?.isSettled && (
+              {currentGroup && !currentGroup.isSettled && (
                 <>
-                  {currentGroup.type === 'household' ? (
+                  {currentGroup?.type === 'household' ? (
                     <Button
                       variant="outline"
                       size="sm"
